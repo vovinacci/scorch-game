@@ -15,3 +15,7 @@ reflow = true
 reflow-mode = "normalize"
 code-blocks = false
 tables = false
+
+# A code block inside a list item needs blank lines around it; that alone should not force blank lines between items.
+[MD076]
+allow-loose-continuation = true
